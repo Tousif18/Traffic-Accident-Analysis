@@ -84,7 +84,7 @@ This analysis highlights key patterns in traffic accident data, such as high acc
 ## Contact Information
 For any inquiries or feedback regarding this project, please contact:
 
-- <a href="https://www.linkedin.com/in/tousif-azim-533313279/">Tousif Azim (LinkedIn)</a>
+- <a href="https://www.linkedin.com/in/tousifazim/">Tousif Azim (LinkedIn)</a>
 - Email: tousifw00431@gmail.com
 
 
